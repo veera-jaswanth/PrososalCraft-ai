@@ -7,6 +7,9 @@ dist/
 .env.local
 .env.production
 
+# Local drafting artifacts
+GEMINI_MASTER_PROMPT.md
+
 # IDE
 .vscode/
 .idea/
